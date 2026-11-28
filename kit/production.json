@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "mode": "narrated",
+  "voiceOver": true,
+  "narrationRisk": "standard",
+  "qualitySensitive": false,
+  "targetDurationSec": null,
+  "frame": { "width": 1920, "height": 1080, "fps": 30, "platform": "none" }
+}

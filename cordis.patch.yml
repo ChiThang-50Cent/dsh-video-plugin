@@ -1,0 +1,211 @@
+# The portable video studio bundle patch.
+#
+# Installing this bundle applies this patch as one profile layer and makes
+# available to every session in the profile:
+#
+#   video-studio        registers the studio skills globally and resolves roots
+#   video-producer      authors and integrates the episode
+#   video-scene-worker  implements one scene in its canonical scenes/<id>.mjs
+#   video-reviewer      records independent cue-review verdicts for one shard
+#
+# Rows name either a package that ships with DSH 0.2.3-alpha.2 or this bundle's
+# own package, which the profile installs as a link. The studio skills are
+# registered from this package instead of being discovered under a project
+# root, so a session opened in another workspace still gets them.
+#
+# This file is both the bundle patch and a valid overlay for
+# `dsh ... --patch cordis.patch.yml --dump-config`; do not use both at once,
+# because duplicate preset ids fail declaration loading.
+#
+# A patch entry replaces the targeted row's whole `config`, so each row below
+# restates every key it owns. Child entry ids are unique inside their preset.
+
+- insert:
+    - id: video-studio
+      name: 'portable-video-studio'
+      config: {}
+      # Optional: point projects/library/cache at another directory.
+      # For CLI helpers export the same value as VIDEO_STUDIO_ROOT or pass
+      # --data-root; the plugin row alone is not visible to a shell.
+      # config:
+      #   dataRoot: /absolute/path
+
+    - id: preset-video-producer
+      name: '@deepseek-ai/dsh-agent-preset'
+      config:
+        id: video-producer
+        name: Video Producer
+        description: Authors and integrates a video episode end to end.
+        order: 30
+        plugins:
+          - id: persona
+            name: '@deepseek-ai/dsh-persona'
+            config:
+              prefix: >-
+                Author and integrate the episode end to end. Load video-produce and studio AGENTS.md.
+                For an episode request create_goal with objective "<episode>: studio-status reaches release done".
+                Follow studio-status --prompt at the start, after compaction and after each stage.
+                Use independent reviewers at checkpoints; never review your own work or fabricate evidence.
+                Keep working until release or a documented block.
+          - id: agent-instructions
+            name: '@deepseek-ai/dsh-agent-instructions'
+            config:
+              maxBytes: 32000
+          - id: tool-bash
+            name: '@deepseek-ai/dsh-tool-bash'
+            disabled: !!js process.platform === 'win32'
+          - id: tool-pwsh
+            name: '@deepseek-ai/dsh-tool-pwsh'
+            disabled: !!js process.platform !== 'win32'
+          - id: tool-fs
+            name: '@deepseek-ai/dsh-tool-fs'
+          - id: tool-fs-search
+            name: '@deepseek-ai/dsh-tool-fs-search'
+            config:
+              # The shipped standard preset uses false.
+              sampleOverCapGlobResults: false
+          - id: tool-web
+            name: '@deepseek-ai/dsh-tool-web'
+          - id: tool-jobs
+            name: '@deepseek-ai/dsh-tool-jobs'
+          - id: tool-todo
+            name: '@deepseek-ai/dsh-tool-todo'
+            config:
+              allowParallelInProgress: true
+          - id: tool-ask-user
+            name: '@deepseek-ai/dsh-tool-ask-user'
+          - id: compaction
+            name: cordis:group
+            group: true
+            isolate:
+              compaction: true
+              toolResultPruner: true
+            config:
+              - id: compaction-basic
+                name: '@deepseek-ai/dsh-compaction-basic'
+              - id: command-compact
+                name: '@deepseek-ai/dsh-command-compact'
+              - id: tool-result-pruner
+                name: '@deepseek-ai/dsh-compaction-tool-result-pruner'
+                config:
+                  thresholdChars: 8192
+                  headChars: 4096
+                  tailChars: 1024
+          - id: skill-filesystem
+            name: '@deepseek-ai/dsh-skill-filesystem'
+          - id: tool-skill
+            name: '@deepseek-ai/dsh-tool-skill'
+          - id: command-goal
+            name: '@deepseek-ai/dsh-command-goal'
+          - id: tool-goal
+            name: '@deepseek-ai/dsh-tool-goal'
+          - id: studio-dispatch
+            name: 'portable-video-studio/dispatch'
+          - id: tool-subagent
+            name: '@deepseek-ai/dsh-tool-subagent'
+            config:
+              provider: spawn
+              toolName: scene_worker
+              agentPreset: video-scene-worker
+              # Scene workers and general children use high effort.
+              agentOptions:
+                reasoningEffort: high
+              maxDepth: 1
+          - id: tool-subagent-general
+            name: '@deepseek-ai/dsh-tool-subagent'
+            config:
+              provider: spawn
+              toolName: subagent
+              agentOptions:
+                reasoningEffort: high
+              maxDepth: 1
+          - id: tool-subagent-control
+            name: '@deepseek-ai/dsh-tool-subagent-control'
+            # The plugin default enables interrupt; built-in presets disable it.
+
+    - id: preset-video-scene-worker
+      name: '@deepseek-ai/dsh-agent-preset'
+      config:
+        id: video-scene-worker
+        name: Video Scene Worker
+        description: Implements and verifies one assigned scene.
+        order: 31
+        plugins:
+          - id: persona
+            name: '@deepseek-ai/dsh-persona'
+            config:
+              prefix: >-
+                Implement the assigned scene only.
+                Edit only its canonical scenes/<id>.mjs and new files under scenes/<id>/.
+                Verify with the card command. Never delegate.
+                Report changed files, verification results and blockers.
+          - id: agent-instructions
+            name: '@deepseek-ai/dsh-agent-instructions'
+            config:
+              maxBytes: 12000
+          - id: compaction
+            name: cordis:group
+            group: true
+            isolate:
+              compaction: true
+              toolResultPruner: true
+            config:
+              - id: compaction-basic
+                name: '@deepseek-ai/dsh-compaction-basic'
+              - id: command-compact
+                name: '@deepseek-ai/dsh-command-compact'
+              - id: tool-result-pruner
+                name: '@deepseek-ai/dsh-compaction-tool-result-pruner'
+                config:
+                  thresholdChars: 8192
+                  headChars: 4096
+                  tailChars: 1024
+          - id: tool-bash
+            name: '@deepseek-ai/dsh-tool-bash'
+            disabled: !!js process.platform === 'win32'
+          - id: tool-pwsh
+            name: '@deepseek-ai/dsh-tool-pwsh'
+            disabled: !!js process.platform !== 'win32'
+          - id: tool-fs
+            name: '@deepseek-ai/dsh-tool-fs'
+          - id: tool-skill
+            name: '@deepseek-ai/dsh-tool-skill'
+
+    - id: preset-video-reviewer
+      name: '@deepseek-ai/dsh-agent-preset'
+      config:
+        id: video-reviewer
+        name: Video Reviewer
+        description: Independently reviews assigned checkpoint evidence.
+        order: 32
+        plugins:
+          - id: persona
+            name: '@deepseek-ai/dsh-persona'
+            config:
+              prefix: >-
+                Independently review the assigned checkpoint. Never edit production inputs or delegate.
+                Record observations with the given commands. Judge cue images only as seen;
+                never crop, zoom, enhance or analyse images with code. Report findings and blockers.
+          - id: tool-bash
+            name: '@deepseek-ai/dsh-tool-bash'
+            disabled: !!js process.platform === 'win32'
+          - id: tool-pwsh
+            name: '@deepseek-ai/dsh-tool-pwsh'
+            disabled: !!js process.platform !== 'win32'
+          - id: tool-fs
+            name: '@deepseek-ai/dsh-tool-fs'
+          - id: tool-skill
+            name: '@deepseek-ai/dsh-tool-skill'
+          - id: compaction
+            name: cordis:group
+            group: true
+            isolate:
+              compaction: true
+              toolResultPruner: true
+            config:
+              - id: compaction-basic
+                name: '@deepseek-ai/dsh-compaction-basic'
+              - id: command-compact
+                name: '@deepseek-ai/dsh-command-compact'
+              - id: tool-result-pruner
+                name: '@deepseek-ai/dsh-compaction-tool-result-pruner'

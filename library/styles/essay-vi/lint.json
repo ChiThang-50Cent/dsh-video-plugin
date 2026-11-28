@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    { "id": "spoken-markdown", "pattern": "\\*\\*|__|~~|`|\\[[^\\]]+\\]\\([^)]+\\)", "message": "Remove Markdown formatting from spoken text." },
+    { "id": "meta-promise", "pattern": "mình\\s+(?:hứa|sẽ\\s+chỉ\\s+cho\\s+bạn)", "message": "Replace the spoken promise with a concrete question." },
+    { "id": "negative-sign", "pattern": "(?:^|[.!?,:;]\\s*|(?:vạch|bằng|tức|là|số|đến|tới|từ|còn|thành|đi|âm)\\s+)trừ\\s+(?:không|một|mốt|hai|ba|bốn|tư|năm|lăm|sáu|bảy|tám|chín|mười|trăm|nghìn|ngàn|triệu|tỷ|\\d)(?![\\p{L}\\p{M}])", "message": "Use âm, not trừ, for a negative sign; retain trừ for subtraction." },
+    { "id": "inclusive-address", "pattern": "chúng\\s+ta|các\\s+bạn|quý\\s+vị", "message": "Use mình–bạn consistently." }
+  ]
+}

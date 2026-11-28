@@ -1,0 +1,7 @@
+node_modules/
+.cache/
+**/work/
+**/exports/*.tmp.*
+.DS_Store
+tts.config.json
+eval-fixtures/

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "essay-vi",
+  "name": "Vietnamese explainer essay (few-shot)",
+  "language": "vi",
+  "genres": [
+    "math-explainer",
+    "tech-explainer",
+    "video-essay"
+  ],
+  "description": "Essay-style Vietnamese narration: a cold open on a concrete object, a punctured familiar answer, claim headings, a thesis-limit-synthesis arc, one metaphor per idea, forward hooks and a callback ending. Taught through complete original exemplars rather than rules alone.",
+  "source": "reference.external.md",
+  "notes": "notes.md",
+  "examples": [
+    "examples/01-khong-phay-chin.md",
+    "examples/02-mat-khau.md",
+    "examples/03-tim-kiem-nhi-phan.md"
+  ],
+  "rights": "notes.md and examples/ are original studio material and may be reused and redistributed. The analysed third-party video and its transcript are not stored here; reference.external.md only cites them.",
+  "useAs": "rhetorical moves, pacing, address and section architecture; read every exemplar in full before drafting",
+  "doNotUseAs": "a factual source, topics or sentences to reuse, or a fixed outline for every genre"
+}

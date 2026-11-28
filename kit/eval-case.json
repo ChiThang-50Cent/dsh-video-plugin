@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "example-scene-layout",
+  "workspace": "../eval-fixtures/example-workspace",
+  "episode": "projects/example-series/episodes/ep-001",
+  "prompt": "Use video-produce to continue the current stage of projects/example-series/episodes/ep-001.",
+  "timeoutSec": 1800,
+  "expect": {
+    "stageBefore": "scenes and layout",
+    "stageAfter": ["scenes and layout", "render"],
+    "progress": true,
+    "untouched": ["narration.md", "audio", "production.json"]
+  }
+}

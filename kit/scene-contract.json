@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "continuity-example",
+  "kind": "title",
+  "durationSec": 10,
+  "renderer": "skia-canvas",
+  "source": "scenes/continuity-example.mjs",
+  "reuseClass": "A",
+  "reuseFrom": null,
+  "templateId": "title-card-v1",
+  "visualGoal": "Present core question",
+  "beatIds": [
+    "b01"
+  ],
+  "assets": [],
+  "narrationSegments": ["seg-001"],
+  "cues": [
+    {
+      "id": "opening",
+      "segmentId": "seg-001",
+      "expectedVisual": "Show the continuity question and graph",
+      "anchor": { "kind": "start" }
+    },
+    {
+      "id": "continuity-condition",
+      "segmentId": "seg-001",
+      "expectedVisual": "Replace the graph with the continuity condition",
+      "anchor": { "kind": "phrase", "text": "Giá trị của hàm tại điểm bằng giới hạn" }
+    }
+  ],
+  "qaRisk": "normal"
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LLM gate calibration case",
+  "type": "object",
+  "required": ["schemaVersion", "id", "gate", "input", "expect", "defectClass", "needsLabel"],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "gate": { "enum": ["narration-g0", "student", "cue-review", null] },
+    "input": { "type": "object", "minProperties": 1 },
+    "expect": {
+      "oneOf": [
+        { "type": "null" },
+        { "type": "object", "required": ["verdict", "criterion"], "additionalProperties": false, "properties": { "verdict": { "enum": ["pass", "block"] }, "criterion": { "type": "string", "minLength": 1 } } }
+      ]
+    },
+    "defectClass": { "type": ["string", "null"], "minLength": 1 },
+    "needsLabel": { "type": "boolean" }
+  },
+  "allOf": [
+    { "if": { "properties": { "needsLabel": { "const": false } } }, "then": { "properties": { "gate": { "type": "string" }, "expect": { "type": "object" }, "defectClass": { "type": "string" } } } }
+  ]
+}

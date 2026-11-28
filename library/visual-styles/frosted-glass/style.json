@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "id": "frosted-glass",
+  "name": "Frosted Glass",
+  "description": "Clear, prominent diagrams and objects in a dark studio, with optional frosted glass for context.",
+  "colors": {
+    "success": "#8fbf8a",
+    "error": "#d9604c",
+    "background": "#0f1114",
+    "ink": "#f2f0ec",
+    "muted": "#8a8f98",
+    "line": "#2a2e35",
+    "accent": "#e7c48d",
+    "structure": "#c7cdd6",
+    "activeStructure": "#f2f0ec",
+    "panel": "#1a1d22"
+  },
+  "typography": {
+    "headline": {
+      "family": "Noto Serif Display",
+      "size": 112,
+      "weight": 400
+    },
+    "body": {
+      "family": "Lato",
+      "size": 40,
+      "weight": 300
+    },
+    "label": {
+      "family": "Lato",
+      "size": 40,
+      "weight": 400
+    },
+    "data": {
+      "family": "Latin Modern Roman",
+      "size": 44,
+      "weight": 400
+    },
+    "code": {
+      "family": "Noto Sans Mono",
+      "size": 34,
+      "weight": 400
+    }
+  },
+  "layout": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "safeMarginsPct": 6
+  },
+  "motion": {
+    "easing": "easeInOut",
+    "fadeSec": 0.6,
+    "paneMoveSec": 0.8,
+    "recedeScale": 0.62,
+    "recedeBlur": 6
+  },
+  "tokens": {
+    "signature": "glass-pane",
+    "backdrop": "studio",
+    "keyLight": 0.13,
+    "light": "231,196,141",
+    "paneAlpha": 0.07,
+    "paneEdge": 0.22,
+    "radius": 28,
+    "vignette": 0.55,
+    "grain": 0.04
+  },
+  "fonts": [
+    {
+      "family": "Noto Serif Display",
+      "file": "fonts/NotoSerifDisplay-Regular.ttf",
+      "license": "SIL Open Font License 1.1"
+    },
+    {
+      "family": "Lato",
+      "file": "fonts/Lato-Light.ttf",
+      "license": "SIL Open Font License 1.1"
+    },
+    {
+      "family": "Lato",
+      "file": "fonts/Lato-Regular.ttf",
+      "license": "SIL Open Font License 1.1"
+    },
+    {
+      "family": "Latin Modern Roman",
+      "file": "fonts/lmroman10-regular.otf",
+      "license": "GUST Font License (TeX Gyre / Latin Modern, redistributable)"
+    },
+    {
+      "family": "Noto Sans Mono",
+      "file": "fonts/NotoSansMono-Regular.ttf",
+      "license": "SIL Open Font License 1.1"
+    }
+  ]
+}

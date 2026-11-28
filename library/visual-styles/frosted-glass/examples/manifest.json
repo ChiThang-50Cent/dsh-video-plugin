@@ -1,0 +1,703 @@
+{
+  "schemaVersion": 1,
+  "examples": [
+    {
+      "id": "section-title",
+      "file": "section-title.mjs",
+      "beats": [
+        "title"
+      ],
+      "domain": "geology",
+      "teaches": "A section counter introduces a centred visual hero before the headline resolves, one layer is highlighted, and the pane recedes.",
+      "variant": {
+        "counter": "PHẦN 04",
+        "headline": "Những tầng đá",
+        "layers": 6
+      },
+      "golden": {
+        "file": "section-title.png",
+        "frames": [
+          1,
+          2.7,
+          4.4,
+          6.1,
+          7.8,
+          9.5
+        ],
+        "sourceSha256": "fb94f7a130f72adbce1a3915fe1ce013cf9c31eb2026718696a33a962b86e780",
+        "styleSha256": "50dcebc221e1228369f802153b6ec3083c6435380367b80bb18e194a994d5a4e",
+        "inputSha256": "33597cb47d6f4399cfb6a23644e4556fc6af977f1cf0d162c828161dc3fc4bc7"
+      }
+    },
+    {
+      "id": "title-orbit",
+      "file": "title-orbit.mjs",
+      "beats": [
+        "title"
+      ],
+      "domain": "astronomy",
+      "teaches": "An offset hero arrives on a pane before a counter and headline resolve alongside it.",
+      "variant": {
+        "headline": "Vòng quỹ đạo",
+        "satelliteCount": 3
+      },
+      "golden": {
+        "file": "title-orbit.png",
+        "frames": [
+          1,
+          2.7,
+          4.4,
+          6.1,
+          7.8,
+          9.5
+        ],
+        "sourceSha256": "fb44d1a56c54ecacd3edbd5c23018f40f5db91dceee603006fe59e643e759d57",
+        "styleSha256": "50dcebc221e1228369f802153b6ec3083c6435380367b80bb18e194a994d5a4e",
+        "inputSha256": "33597cb47d6f4399cfb6a23644e4556fc6af977f1cf0d162c828161dc3fc4bc7"
+      }
+    },
+    {
+      "id": "build-arch",
+      "file": "build-arch.mjs",
+      "beats": [
+        "build"
+      ],
+      "domain": "architecture",
+      "teaches": "Establish the frame, stagger the parts into place, and highlight the piece that completes the whole.",
+      "variant": {
+        "title": "KIẾN TRÚC VÒM ĐÁ",
+        "stones": 7
+      },
+      "golden": {
+        "file": "build-arch.png",
+        "frames": [
+          1,
+          3.1,
+          5.2,
+          7.3,
+          9.4,
+          11.5
+        ],
+        "sourceSha256": "8ec3bb3bfc63d4d24c4657cf4871a22cdf72e2d0396f92d80decc125e2ea3f7f",
+        "styleSha256": "50dcebc221e1228369f802153b6ec3083c6435380367b80bb18e194a994d5a4e",
+        "inputSha256": "4439519f5b1be18336b3927c7c9aa67d4f844572d3942a98a67727d824459aa3"
+      }
+    },
+    {
+      "id": "narrated-molecule",
+      "file": "narrated-molecule.mjs",
+      "beats": [
+        "build"
+      ],
+      "domain": "chemistry",
+      "teaches": "Use narration cues to introduce components, connect them, and resolve the whole in short, ordered moves.",
+      "variant": {
+        "title": "LIÊN KẾT PHÂN TỬ",
+        "atoms": [
+          "H",
+          "Br"
+        ],
+        "formula": "\\mathrm{HBr}"
+      },
+      "cues": {
+        "first": 1.2,
+        "second": 3.6,
+        "link": 7,
+        "whole": 11.5
+      },
+      "golden": {
+        "file": "narrated-molecule.png",
+        "frames": [
+          1,
+          3.9,
+          6.8,
+          9.7,
+          12.6,
+          15.5
+        ],
+        "sourceSha256": "314c306ac91fbc9dcc081dc84e3f7be0738515fecd9f3a8eab064684de1c2839",
+        "styleSha256": "50dcebc221e1228369f802153b6ec3083c6435380367b80bb18e194a994d5a4e",
+        "inputSha256": "39f889c3217d3565cf54009d62567751947c9cb75f0121510eae3aabee765d1d"
+      }
+    },
+    {
+      "id": "compare",
+      "file": "compare.mjs",
+      "beats": [
+        "compare"
+      ],
+      "domain": "computing",
+      "teaches": "Alternate focus between two quantities, recede the first, and centre the second.",
+      "variant": {
+        "labels": [
+          "TÌM KIẾM TUẦN TỰ",
+          "TÌM KIẾM NHỊ PHÂN"
+        ],
+        "values": [
+          65536,
+          16
+        ]
+      },
+      "golden": {
+        "file": "compare.png",
+        "frames": [
+          1,
+          2.7,
+          4.4,
+          6.1,
+          7.8,
+          9.5
+        ],
+        "sourceSha256": "a6c4f27b7da16f80942432197878472f0f13cb88e6c2260db01faedd8d116c0f",
+        "styleSha256": "50dcebc221e1228369f802153b6ec3083c6435380367b80bb18e194a994d5a4e",
+        "inputSha256": "33597cb47d6f4399cfb6a23644e4556fc6af977f1cf0d162c828161dc3fc4bc7"
+      }
+    },
+    {
+      "id": "compare-heartbeats",
+      "file": "compare-heartbeats.mjs",
+      "beats": [
+        "compare"
+      ],
+      "domain": "zoology",
+      "teaches": "Compare rhythmic marks over a shared window, recede the rows, and reveal their ratio on a fresh pane.",
+      "variant": {
+        "animals": [
+          "CHIM RUỒI",
+          "CÁ VOI XANH"
+        ],
+        "rates": [
+          500,
+          12
+        ]
+      },
+      "golden": {
+        "file": "compare-heartbeats.png",
+        "frames": [
+          1,
+          2.7,
+          4.4,
+          6.1,
+          7.8,
+          9.5
+        ],
+        "sourceSha256": "3b258301a7de1487a977b5843bcea4143481494a1a94ff2c1ae8a77101226de7",
+        "styleSha256": "50dcebc221e1228369f802153b6ec3083c6435380367b80bb18e194a994d5a4e",
+        "inputSha256": "33597cb47d6f4399cfb6a23644e4556fc6af977f1cf0d162c828161dc3fc4bc7"
+      }
+    },
+    {
+      "id": "formula-steps",
+      "file": "formula-steps.mjs",
+      "beats": [
+        "transform"
+      ],
+      "domain": "physics",
+      "teaches": "Move a highlighted term across an equality, collapse the fraction, then swap sides as earlier panes recede.",
+      "variant": {
+        "labels": [
+          "GIA TỐC TRUNG BÌNH",
+          "NHÂN HAI VẾ",
+          "BIẾN ĐỔI VẬN TỐC"
+        ],
+        "steps": [
+          "a = \\frac{\\Delta v}{t}",
+          "a \\cdot t = \\Delta v",
+          "\\Delta v = a \\cdot t"
+        ],
+        "left": "a",
+        "numerator": "\\Delta v",
+        "moving": "t",
+        "multiplied": "a \\cdot t"
+      },
+      "golden": {
+        "file": "formula-steps.png",
+        "frames": [
+          1,
+          2.9,
+          4.8,
+          6.7,
+          8.6,
+          10.5
+        ],
+        "sourceSha256": "b274d2e1b337c40b6aebc758633e2963a8b7812f0f84016d3364baa9a20fc908",
+        "styleSha256": "50dcebc221e1228369f802153b6ec3083c6435380367b80bb18e194a994d5a4e",
+        "inputSha256": "84207a73bee0b4fafd51faefabe56a6fe2be25345fc4b185f2a8db168e20fa43"
+      }
+    },
+    {
+      "id": "transform-recipe-scale",
+      "file": "transform-recipe-scale.mjs",
+      "beats": [
+        "transform"
+      ],
+      "domain": "cooking",
+      "teaches": "Stagger glass marks into a pane, grow them together, then recede them behind the common factor.",
+      "variant": {
+        "from": 3,
+        "to": 6,
+        "ingredients": [
+          {
+            "label": "BỘT MÌ",
+            "value": 120
+          },
+          {
+            "label": "NƯỚC",
+            "value": 80
+          },
+          {
+            "label": "BƠ",
+            "value": 50
+          },
+          {
+            "label": "ĐƯỜNG",
+            "value": 30
+          }
+        ]
+      },
+      "golden": {
+        "file": "transform-recipe-scale.png",
+        "frames": [
+          1,
+          2.9,
+          4.8,
+          6.7,
+          8.6,
+          10.5
+        ],
+        "sourceSha256": "d77fcaac5901e2d1a3bd45a2585adf6fd2d6f020341a40c151ae8c8ffb58110d",
+        "styleSha256": "50dcebc221e1228369f802153b6ec3083c6435380367b80bb18e194a994d5a4e",
+        "inputSha256": "84207a73bee0b4fafd51faefabe56a6fe2be25345fc4b185f2a8db168e20fa43"
+      }
+    },
+    {
+      "id": "graph",
+      "file": "graph.mjs",
+      "beats": [
+        "data"
+      ],
+      "domain": "calculus",
+      "teaches": "Build a continuous curve, move a tangent along it, then recede the graph as the general rule resolves.",
+      "variant": {
+        "title": "ĐỒ THỊ HÀM BẬC HAI",
+        "coefficient": 0.5,
+        "functionLabel": "y = 0,5x²",
+        "derivative": "f'(x) = x"
+      },
+      "golden": {
+        "file": "graph.png",
+        "frames": [
+          1,
+          2.7,
+          4.4,
+          6.1,
+          7.8,
+          9.5
+        ],
+        "sourceSha256": "1d2af3d27ab4ef7d00419bba17e4647a592f2b5688b0e82b8eeb2cdb3f2adc7d",
+        "styleSha256": "50dcebc221e1228369f802153b6ec3083c6435380367b80bb18e194a994d5a4e",
+        "inputSha256": "33597cb47d6f4399cfb6a23644e4556fc6af977f1cf0d162c828161dc3fc4bc7"
+      }
+    },
+    {
+      "id": "data-population",
+      "file": "data-population.mjs",
+      "beats": [
+        "data"
+      ],
+      "domain": "demography",
+      "teaches": "Assemble proportional parts into a whole, then highlight the share of interest.",
+      "variant": {
+        "title": "PHÂN BỐ DÂN SỐ ĐÔ THỊ",
+        "groups": [
+          {
+            "label": "THIẾU NIÊN",
+            "value": 30
+          },
+          {
+            "label": "LAO ĐỘNG",
+            "value": 40
+          },
+          {
+            "label": "HƯU TRÍ",
+            "value": 30
+          }
+        ],
+        "highlight": 2
+      },
+      "golden": {
+        "file": "data-population.png",
+        "frames": [
+          1,
+          2.7,
+          4.4,
+          6.1,
+          7.8,
+          9.5
+        ],
+        "sourceSha256": "1f710639d1ef3a2d0bf5cc84d6ffc443c974e0bdbdb25f98016c4678531e694e",
+        "styleSha256": "50dcebc221e1228369f802153b6ec3083c6435380367b80bb18e194a994d5a4e",
+        "inputSha256": "33597cb47d6f4399cfb6a23644e4556fc6af977f1cf0d162c828161dc3fc4bc7"
+      }
+    },
+    {
+      "id": "pattern-phyllotaxis",
+      "file": "pattern-phyllotaxis.mjs",
+      "beats": [
+        "pattern"
+      ],
+      "domain": "botany",
+      "teaches": "Accumulate individual marks into a pattern, recede it, and reveal its governing rule.",
+      "variant": {
+        "label": "CẤU TRÚC ĐĨA HẠT",
+        "count": 56,
+        "ruleLabel": "GÓC XOAY CỐ ĐỊNH"
+      },
+      "golden": {
+        "file": "pattern-phyllotaxis.png",
+        "frames": [
+          1,
+          3.1,
+          5.2,
+          7.3,
+          9.4,
+          11.5
+        ],
+        "sourceSha256": "7c82a558e43554cc73d1f723d83755ec01e50bddd5121811dec526a85e555a79",
+        "styleSha256": "50dcebc221e1228369f802153b6ec3083c6435380367b80bb18e194a994d5a4e",
+        "inputSha256": "4439519f5b1be18336b3927c7c9aa67d4f844572d3942a98a67727d824459aa3"
+      }
+    },
+    {
+      "id": "pattern-weave",
+      "file": "pattern-weave.mjs",
+      "beats": [
+        "pattern"
+      ],
+      "domain": "textiles",
+      "teaches": "Introduce and outline a repeatable unit before tiling it into a whole.",
+      "variant": {
+        "label": "MẮT DỆT CƠ BẢN",
+        "resultLabel": "TẤM VẢI DỆT",
+        "columns": 4,
+        "rows": 4
+      },
+      "golden": {
+        "file": "pattern-weave.png",
+        "frames": [
+          1,
+          3.1,
+          5.2,
+          7.3,
+          9.4,
+          11.5
+        ],
+        "sourceSha256": "57796caa00e68e7885a2787a984147c9bd169254f2e6589cf132b44311a6852b",
+        "styleSha256": "50dcebc221e1228369f802153b6ec3083c6435380367b80bb18e194a994d5a4e",
+        "inputSha256": "4439519f5b1be18336b3927c7c9aa67d4f844572d3942a98a67727d824459aa3"
+      }
+    },
+    {
+      "id": "binary-search",
+      "file": "binary-search.mjs",
+      "beats": [
+        "process"
+      ],
+      "domain": "computing",
+      "teaches": "Split an active range, recede the discarded portion, expand the retained portion, and resolve on a fresh pane.",
+      "variant": {
+        "total": 65536,
+        "target": 38217,
+        "questions": 16,
+        "intro": "Mười sáu câu hỏi",
+        "result": "2^{16} \\ge 65\\,536"
+      },
+      "golden": {
+        "file": "binary-search.png",
+        "frames": [
+          1,
+          2.6,
+          4.2,
+          5.8,
+          7.4,
+          9
+        ],
+        "sourceSha256": "eb4bf5e3deb43742c45ad7270884969ee8fdb57e158ceb71274b661f03399d77",
+        "styleSha256": "50dcebc221e1228369f802153b6ec3083c6435380367b80bb18e194a994d5a4e",
+        "inputSha256": "a48dc37db524482f6518f41975396f443800f52bce443205b9b2f9f83d0e507d"
+      }
+    },
+    {
+      "id": "code",
+      "file": "code.mjs",
+      "beats": [
+        "process"
+      ],
+      "domain": "programming",
+      "teaches": "Move an execution light through a code pane while highlighting the current input and updating state, then resolve the result.",
+      "variant": {
+        "inputLabel": "DÃY DỮ LIỆU",
+        "values": [
+          3,
+          8,
+          5,
+          11
+        ]
+      },
+      "golden": {
+        "file": "code.png",
+        "frames": [
+          1,
+          2.7,
+          4.4,
+          6.1,
+          7.8,
+          9.5
+        ],
+        "sourceSha256": "09938d658469c0e1bc3a6c2dce88550ec2e243b3eb3a5da862218cdef92294f9",
+        "styleSha256": "50dcebc221e1228369f802153b6ec3083c6435380367b80bb18e194a994d5a4e",
+        "inputSha256": "33597cb47d6f4399cfb6a23644e4556fc6af977f1cf0d162c828161dc3fc4bc7"
+      }
+    },
+    {
+      "id": "process-water-cycle",
+      "file": "process-water-cycle.mjs",
+      "beats": [
+        "process"
+      ],
+      "domain": "earth-science",
+      "teaches": "Establish a loop, then follow its flow while transferring focus between stages before lighting the whole loop.",
+      "variant": {
+        "title": "CHU TRÌNH TUẦN HOÀN NƯỚC",
+        "stages": [
+          "BỐC HƠI NƯỚC",
+          "TỤ HƠI",
+          "GIÁNG THỦY",
+          "DÒNG CHẢY"
+        ]
+      },
+      "golden": {
+        "file": "process-water-cycle.png",
+        "frames": [
+          1,
+          3.1,
+          5.2,
+          7.3,
+          9.4,
+          11.5
+        ],
+        "sourceSha256": "ab2c601debf7058533f1e63659e364b81627c96df2d8ab23bcba6dde26fa2ddd",
+        "styleSha256": "50dcebc221e1228369f802153b6ec3083c6435380367b80bb18e194a994d5a4e",
+        "inputSha256": "4439519f5b1be18336b3927c7c9aa67d4f844572d3942a98a67727d824459aa3"
+      }
+    },
+    {
+      "id": "story-potter",
+      "file": "story-potter.mjs",
+      "beats": [
+        "story"
+      ],
+      "domain": "craft",
+      "teaches": "Successive object vignettes take focus while earlier moments recede, ending on the finished object.",
+      "variant": {
+        "labels": [
+          "BÀN XOAY GỐM",
+          "TẠO DÁNG GỐM",
+          "LÒ NUNG GỐM"
+        ]
+      },
+      "golden": {
+        "file": "story-potter.png",
+        "frames": [
+          1,
+          3.1,
+          5.2,
+          7.3,
+          9.4,
+          11.5
+        ],
+        "sourceSha256": "2bf14779428d3b4bb4a3324b62f89055dbf950dc72a4512b53ebfcdf1405f1c6",
+        "styleSha256": "50dcebc221e1228369f802153b6ec3083c6435380367b80bb18e194a994d5a4e",
+        "inputSha256": "4439519f5b1be18336b3927c7c9aa67d4f844572d3942a98a67727d824459aa3"
+      }
+    },
+    {
+      "id": "story-voyage",
+      "file": "story-voyage.mjs",
+      "beats": [
+        "story"
+      ],
+      "domain": "exploration",
+      "teaches": "Move a marker through sequential waypoints, then recede the route and isolate the destination.",
+      "variant": {
+        "title": "CHUYẾN ĐI XA",
+        "places": [
+          "BẾN SƯƠNG",
+          "ĐỒI GIÓ",
+          "THUNG LŨNG",
+          "HỒ BÌNH YÊN"
+        ],
+        "days": [
+          "NGÀY 1",
+          "NGÀY 2",
+          "NGÀY 4",
+          "NGÀY 7"
+        ],
+        "ending": "HỒ BÌNH YÊN"
+      },
+      "golden": {
+        "file": "story-voyage.png",
+        "frames": [
+          1,
+          3.1,
+          5.2,
+          7.3,
+          9.4,
+          11.5
+        ],
+        "sourceSha256": "2945503c40d70a3577ef9c8350ba120eceffed01f94cd196d0618ba17f7d1a4d",
+        "styleSha256": "50dcebc221e1228369f802153b6ec3083c6435380367b80bb18e194a994d5a4e",
+        "inputSha256": "4439519f5b1be18336b3927c7c9aa67d4f844572d3942a98a67727d824459aa3"
+      }
+    },
+    {
+      "id": "recap-food-web",
+      "file": "recap-food-web.mjs",
+      "beats": [
+        "recap"
+      ],
+      "domain": "ecology",
+      "teaches": "Returning objects assemble before directional connections reveal the whole structure.",
+      "variant": {
+        "labels": [
+          "CÂY NON",
+          "BỌ CÁNH CỨNG",
+          "CHIM RỪNG"
+        ],
+        "links": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      "golden": {
+        "file": "recap-food-web.png",
+        "frames": [
+          1,
+          3.1,
+          5.2,
+          7.3,
+          9.4,
+          11.5
+        ],
+        "sourceSha256": "6617b13eefbb23eddb36c97c9e7293f7604d3e2321c9d43c46666b7bbbd9c47e",
+        "styleSha256": "50dcebc221e1228369f802153b6ec3083c6435380367b80bb18e194a994d5a4e",
+        "inputSha256": "4439519f5b1be18336b3927c7c9aa67d4f844572d3942a98a67727d824459aa3"
+      }
+    },
+    {
+      "id": "recap-budget",
+      "file": "recap-budget.mjs",
+      "beats": [
+        "recap"
+      ],
+      "domain": "personal-finance",
+      "teaches": "Returning values recede and resolve into a highlighted share of a whole.",
+      "variant": {
+        "labels": [
+          "THU NHẬP THÁNG",
+          "CHI PHÍ",
+          "DỰ PHÒNG",
+          "LÃI SUẤT"
+        ],
+        "values": [
+          12,
+          7,
+          4,
+          1
+        ],
+        "savingIndex": 2,
+        "total": 12,
+        "summary": "PHẦN DỰ PHÒNG"
+      },
+      "golden": {
+        "file": "recap-budget.png",
+        "frames": [
+          1,
+          3.1,
+          5.2,
+          7.3,
+          9.4,
+          11.5
+        ],
+        "sourceSha256": "181c0cae25259270ae01ee8f6cd8b2309a31d7f679ac1ce8ddb3e0cd2853eab5",
+        "styleSha256": "50dcebc221e1228369f802153b6ec3083c6435380367b80bb18e194a994d5a4e",
+        "inputSha256": "4439519f5b1be18336b3927c7c9aa67d4f844572d3942a98a67727d824459aa3"
+      }
+    },
+    {
+      "id": "transition-weather",
+      "file": "transition-weather.mjs",
+      "beats": [
+        "transition"
+      ],
+      "domain": "meteorology",
+      "teaches": "A completed hero recedes as a fresh pane rises and reveals the next hero.",
+      "variant": {
+        "firstLabel": "MÂY TẦNG",
+        "nextLabel": "LUỒNG GIÓ",
+        "windLines": 5
+      },
+      "golden": {
+        "file": "transition-weather.png",
+        "frames": [
+          1,
+          2.9,
+          4.8,
+          6.7,
+          8.6,
+          10.5
+        ],
+        "sourceSha256": "d5ab799080c7ffa288a6afad09b76bc9f8ef732c35322ecccc09417bbe7b700e",
+        "styleSha256": "50dcebc221e1228369f802153b6ec3083c6435380367b80bb18e194a994d5a4e",
+        "inputSha256": "84207a73bee0b4fafd51faefabe56a6fe2be25345fc4b185f2a8db168e20fa43"
+      }
+    },
+    {
+      "id": "transition-heart-lungs",
+      "file": "transition-heart-lungs.mjs",
+      "beats": [
+        "transition"
+      ],
+      "domain": "medicine",
+      "teaches": "Carry attention along a shared connector while the established hero recedes and the next hero arrives.",
+      "variant": {
+        "first": "CƠ TIM",
+        "second": "LÁ PHỔI"
+      },
+      "golden": {
+        "file": "transition-heart-lungs.png",
+        "frames": [
+          1,
+          3.1,
+          5.2,
+          7.3,
+          9.4,
+          11.5
+        ],
+        "sourceSha256": "4c77fb338bf1ea45091b37ee192e930644513913f95b55cbac62b498e1875aac",
+        "styleSha256": "50dcebc221e1228369f802153b6ec3083c6435380367b80bb18e194a994d5a4e",
+        "inputSha256": "4439519f5b1be18336b3927c7c9aa67d4f844572d3942a98a67727d824459aa3"
+      }
+    }
+  ]
+}

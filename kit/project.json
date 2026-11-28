@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "name": "Untitled series",
+  "slug": "example-series",
+  "visualStyle": "default",
+  "episodesDir": "episodes",
+  "sourcePolicy": "original-or-attributed",
+  "styleRefs": [],
+  "defaultMode": "narrated"
+}

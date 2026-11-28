@@ -1,0 +1,7 @@
+{
+  "spokenWordsPerMinute": 280,
+  "operators": ["lớn hơn hoặc bằng", "nhỏ hơn hoặc bằng", "tổng của", "tích của", "lớn hơn", "nhỏ hơn", "cộng", "trừ", "nhân", "chia", "bằng", "phân phối"],
+  "numbers": ["không", "một", "hai", "ba", "bốn", "năm", "sáu", "bảy", "tám", "chín", "mười", "trăm", "nghìn", "triệu", "tỷ"],
+  "units": ["giây", "phút", "giờ", "mét", "ki lô mét", "đồng", "năm", "thế kỷ"],
+  "thresholds": { "operators-per-sentence": 4, "repeated-term": 3, "quantities-per-paragraph": 14, "proper-names-per-section": 5, "spoken-variables": 2 }
+}
